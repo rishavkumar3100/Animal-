@@ -1,80 +1,50 @@
-# 🐾 Animal Breed Recognition & Owner Finder (QR-Based System)
-📌 Project Description
-This project is an AI-powered web application designed to identify animal breeds and help find their owners using a QR-based tracking system. It combines computer vision, machine learning, and QR technology to solve real-world problems like lost pets and animal identification.
+# Welcome to your Expo app 👋
 
-The system allows users to:
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-Upload or capture an image of an animal to detect its breed
+## Get started
 
-Generate a unique QR code linked to the animal and its owner
+1. Install dependencies
 
-Scan the QR code to retrieve owner details and contact information
+   ```bash
+   npm install
+   ```
 
-This makes it easier to reunite lost pets with their owners and helps in maintaining a digital identity for animals.
+2. Start the app
 
-🚀 Features
-🧠 AI-Based Breed Detection
+   ```bash
+   npx expo start
+   ```
 
-Uses image recognition to identify animal breeds
+In the output, you'll find options to open the app in a
 
-📷 Image Upload / Live Capture
+- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-Users can upload or capture animal images
+You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-🔍 Owner Finder System
+## Get a fresh project
 
-Retrieve owner details via QR code scan
+When you're ready, run:
 
-🔳 QR Code Generation
+```bash
+npm run reset-project
+```
 
-Unique QR assigned to each registered animal
+This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
-🐕 Animal Registration
+## Learn more
 
-Store animal details like name, breed, owner info
+To learn more about developing your project with Expo, look at the following resources:
 
-📱 Responsive Interface
+- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
+- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-Works on desktop and mobile devices
+## Join the community
 
-🛠️ Tech Stack
-Frontend: HTML, CSS, JavaScript
+Join our community of developers creating universal apps.
 
-Backend: Python (Flask / Django)
-
-Machine Learning: TensorFlow / OpenCV
-
-Database: SQLite / MySQL
-
-QR Code: Python QR libraries
-
-🎯 Use Cases
-Lost & Found Pet Recovery
-
-Animal Shelters & NGOs
-
-Veterinary Clinics
-
-Smart Pet Identification System
-
-🔮 Future Enhancements
-📱 Mobile App Integration
-
-🌍 GPS Tracking for Animals
-
-☁️ Cloud Database Integration
-
-🔔 Notification System for Lost Pets
-
-🤝 Contributing
-Contributions are welcome!
-Feel free to fork this repo and submit a pull request.
-
-
-
-👤 Author
-Rishav Kumar
-
-🔗 Note
-Your project environment includes recommended tools like Expo support 
-extensions which can be useful if you extend this into a mobile app later.
+- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
+- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
